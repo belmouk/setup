@@ -1,5 +1,9 @@
 {
   "singleQuote": true,
   "semi": false,
-  "trailingComma": "all"
+  "trailingComma": "all",
+  "quoteProps": "as-needed",
+  "arrowParens": "always",
+  "printWidth": 100,
+  "proseWrap": "preserve"
 }

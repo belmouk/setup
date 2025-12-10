@@ -7,12 +7,24 @@
   "extends": [
     "eslint:recommended",
     "plugin:import/recommended",
+    "plugin:promise/recommended",
+    "plugin:jest/recommended",
     "prettier"
   ],
-  "plugins": ["import"],
+  "plugins": ["import", "promise", "jest"],
+  "overrides": [
+    {
+      "files": ["**/*.test.js", "**/*.spec.js"],
+      "env": {
+        "jest": true
+      }
+    }
+  ],
   "rules": {
-    "import/no-unresolved": "error",
     "no-unused-vars": "warn",
-    "no-undef": "error"
+    "no-undef": "error",
+    "import/no-unresolved": "error",
+    "promise/always-return": "warn",
+    "promise/no-return-wrap": "error"
   }
 }
